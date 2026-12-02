@@ -70,6 +70,7 @@ This is a free, non-commercial fan project. If you're enjoying the digital versi
 - `src/hooks/` — Custom React hooks (useGameState)
 - `realtime/` — Cloudflare Worker + Durable Object for lobbies and realtime relay
 - `tests/engine/` — Unit tests for the engine (⚠️ currently broken—Jest dependency issues)
+- `ROADMAP.md` — What's planned and what has shipped
 - `BUILD_PLAN.md` — Phased build plan (all phases complete)
 - `REALTIME_SETUP.md` — Online multiplayer setup instructions
 - `PHASE4_GAME_SYNC.md` — Multiplayer sync model details
