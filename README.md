@@ -1,5 +1,7 @@
 # Heroes & Wizards (digital fan version)
 
+![The Heroes & Wizards fan-made online start screen](docs/media/cover.png)
+
 A **fan-made**, **non-commercial** web app to play the card game **Heroes & Wizards** in the browser. You can play it online at **[heroesandwizards.online](https://www.heroesandwizards.online/)**. Built with React and Next.js. Supports **2–5 players** in local hot-seat play (same device) or **online multiplayer** (create/join lobbies with real-time sync via a Cloudflare Worker).
 
 ## Play online
